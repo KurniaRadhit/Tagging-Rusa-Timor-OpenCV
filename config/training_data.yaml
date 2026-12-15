@@ -1,0 +1,22 @@
+path: /content/DEER_CV/DEER_11KP_V1
+train: images/train
+val: images/val
+test: images/test
+nc: 1
+names:
+  0: deer_head
+kpt_shape:
+- 11
+- 3
+flip_idx:
+- 1
+- 0
+- 2
+- 4
+- 3
+- 6
+- 5
+- 8
+- 7
+- 9
+- 10

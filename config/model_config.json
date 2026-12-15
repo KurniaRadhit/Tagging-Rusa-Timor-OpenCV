@@ -1,0 +1,75 @@
+{
+  "model": "models/deer_11kp_v1.pt",
+  "model_type": "YOLO26n Pose",
+  "task": "pose",
+  "class_name": "deer_head",
+  "imgsz": 640,
+  "confidence": 0.65,
+  "rect": false,
+  "keypoint_shape": [
+    11,
+    3
+  ],
+  "keypoint_names": [
+    "right_eye",
+    "left_eye",
+    "nose",
+    "right_earbase",
+    "left_earbase",
+    "right_earend",
+    "left_earend",
+    "mouth_end_right",
+    "mouth_end_left",
+    "upper_jaw",
+    "lower_jaw"
+  ],
+  "flip_idx": [
+    1,
+    0,
+    2,
+    4,
+    3,
+    6,
+    5,
+    8,
+    7,
+    9,
+    10
+  ],
+  "groups": {
+    "3KP": [
+      0,
+      1,
+      2
+    ],
+    "5KP": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "11KP": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "geometry_reference": [
+    0,
+    1
+  ],
+  "keypoint_confidence_threshold": null,
+  "ultralytics_version": "8.4.226",
+  "torch_version": "2.14.1+cu130",
+  "model_sha256": "1005288fef18e3f7dad0acb3eb7a26fce1bc805bb103afd26298785584dc1259",
+  "license_clearance": "UNVERIFIED"
+}

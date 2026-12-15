@@ -1,0 +1,3 @@
+uid,category,TP,FP,FN,TN,max_confidence
+awa_2435,deer,0,0,1,0,0.5469024181365967
+awa_2302,deer,0,0,1,0,0.37076398730278015

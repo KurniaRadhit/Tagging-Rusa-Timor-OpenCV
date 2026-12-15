@@ -1,0 +1,2 @@
+threshold,TP,FP,FN,TN,precision,recall,f1,negative_fpr,human_fp,animal_fp,background_fp,human_fpr,animal_fpr,background_fpr
+0.65,37,0,2,66,1.0,0.9487179487179487,0.9736842105263158,0.0,0,0,0,0.0,0.0,0.0

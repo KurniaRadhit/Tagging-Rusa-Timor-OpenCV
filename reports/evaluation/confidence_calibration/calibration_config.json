@@ -1,0 +1,14 @@
+{
+  "model": "/content/drive/MyDrive/DEER_CV_TRAINING/DEER_11KP_V1_YOLO26n/weights/best.pt",
+  "calibration_split": "val",
+  "confidence": 0.65,
+  "matching_iou": 0.5,
+  "imgsz": 640,
+  "rect": false,
+  "precision": 1.0,
+  "recall": 0.9230769230769231,
+  "f1": 0.9600000000000001,
+  "human_fp": 0,
+  "animal_fp": 0,
+  "background_fp": 0
+}
